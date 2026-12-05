@@ -1,0 +1,25 @@
+2026-12-05 03:55:05 | INFO     | log | main.py:3 | <module>() | u
+2026-12-05 03:55:07 | INFO     | log | main.py:3 | <module>() | u
+2026-12-05 03:56:30 | INFO     | log | main.py:3 | <module>() | yo
+2026-12-05 04:00:10 | DEBUG    | log | main.py:5 | sum() | c(3) = a(1) + b(2)
+2026-12-05 04:00:10 | INFO     | log | main.py:9 | <module>() | d(3)
+2026-12-05 04:02:40 | DEBUG    | log | main.py:5 | sum() | c(3) = a(1) + b(2)
+2026-12-05 04:02:40 | INFO     | log | main.py:10 | <module>() | d(3)
+2026-12-05 04:02:50 | DEBUG    | log | main.py:5 | sum() | c(3) = a(1) + b(2)
+2026-12-05 04:02:50 | INFO     | log | main.py:9 | <module>() | d(3)
+2026-12-05 04:03:51 | DEBUG    | log | main.py:5 | sum() | c(3) = a(1) + b(2)
+2026-12-05 04:03:51 | INFO     | log | main.py:9 | <module>() | d=3
+2026-12-05 04:05:01 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:05:32 | DEBUG    | log | main.py:6 | sum() | c(3) = a(1) + b(2)
+2026-12-05 04:05:32 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:06:14 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:08:59 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:10:43 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:11:06 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:11:47 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:12:01 | DEBUG    | log | main.py:6 | sum() | c(3) = a(1) + b(2) asldfiasldifjlaweijflasdijflasdijflasidfjlasdfj
+2026-12-05 04:12:01 | INFO     | log | main.py:12 | <module>() | d=3
+2026-12-05 04:13:46 | DEBUG    | log | main.py:7 | sum() | c(3) = a(1) + b(2)
+    asdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdfasdfsadf
+    
+2026-12-05 04:13:46 | INFO     | log | main.py:15 | <module>() | d=3
